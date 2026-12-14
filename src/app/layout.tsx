@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Suspense } from "react";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
 import "./globals.css";
@@ -36,7 +37,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Saltar al contenido principal
         </a>
-        <Navbar />
+        <Suspense fallback={<div className="h-16 border-b border-border bg-surface" />}>
+          <Navbar />
+        </Suspense>
         <main
           id="contenido-principal"
           className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6"

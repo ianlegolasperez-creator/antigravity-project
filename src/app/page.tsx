@@ -1,4 +1,7 @@
 import Link from "next/link";
+import { Suspense } from "react";
+import { HomeClient } from "@/components/HomeClient";
+import { getDataSource } from "@/lib/data-source";
 import {
   ArrowRightIcon,
   SearchIcon,
@@ -65,6 +68,11 @@ const QUICK_ACCESS = [
   },
 ] as const;
 
+async function HomeDynamic() {
+  const initialData = await getDataSource().getSnapshot();
+  return <HomeClient initialData={initialData} />;
+}
+
 export default function HomePage() {
   return (
     <div className="flex flex-col gap-10">
@@ -98,6 +106,12 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <Suspense
+        fallback={<p className="text-fg-muted">Cargando resumen de la clase…</p>}
+      >
+        <HomeDynamic />
+      </Suspense>
 
       <section aria-labelledby="pilares-heading" className="space-y-4">
         <h2 id="pilares-heading" className="text-xl font-semibold text-fg">
