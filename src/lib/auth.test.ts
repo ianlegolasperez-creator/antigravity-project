@@ -58,8 +58,7 @@ describe("autenticación PIN, cookie HMAC y protección de Server Actions", () =
     process.env = { ...ORIGINAL_ENV };
     delete process.env.ADMIN_PIN;
     delete process.env.ADMIN_SESSION_SECRET;
-    delete process.env.NEXT_PUBLIC_SUPABASE_URL;
-    delete process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+    delete process.env.NEXT_PUBLIC_DATA_MODE;
     process.env.NEXT_PUBLIC_DEMO = "1";
   });
 
@@ -85,8 +84,7 @@ describe("autenticación PIN, cookie HMAC y protección de Server Actions", () =
 
   it("rechaza el fallback 1234 fuera de modo demo si no existe ADMIN_PIN", () => {
     delete process.env.NEXT_PUBLIC_DEMO;
-    process.env.NEXT_PUBLIC_SUPABASE_URL = "https://proyecto.supabase.co";
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY = "anon-key-prueba";
+    process.env.NEXT_PUBLIC_DATA_MODE = "archivo";
 
     expect(verifyAdminPin("1234")).toBe(false);
   });

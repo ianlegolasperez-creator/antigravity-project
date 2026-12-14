@@ -1,0 +1,2662 @@
+{
+  "version": 1,
+  "salones": [
+    {
+      "id": "salon-1",
+      "nombre": "Salón 1° A",
+      "orden": 1,
+      "notas_publicas": true
+    },
+    {
+      "id": "salon-2",
+      "nombre": "Salón 1° B",
+      "orden": 2,
+      "notas_publicas": true
+    },
+    {
+      "id": "salon-3",
+      "nombre": "Salón 2° A",
+      "orden": 3,
+      "notas_publicas": true
+    },
+    {
+      "id": "salon-4",
+      "nombre": "Salón 2° B",
+      "orden": 4,
+      "notas_publicas": true
+    }
+  ],
+  "grupos": [
+    {
+      "id": "grupo-1-1",
+      "salon_id": "salon-1",
+      "nombre": "Grupo Alfa",
+      "orden": 1
+    },
+    {
+      "id": "grupo-1-2",
+      "salon_id": "salon-1",
+      "nombre": "Grupo Beta",
+      "orden": 2
+    },
+    {
+      "id": "grupo-1-3",
+      "salon_id": "salon-1",
+      "nombre": "Grupo Gamma",
+      "orden": 3
+    },
+    {
+      "id": "grupo-1-4",
+      "salon_id": "salon-1",
+      "nombre": "Grupo Delta",
+      "orden": 4
+    },
+    {
+      "id": "grupo-2-1",
+      "salon_id": "salon-2",
+      "nombre": "Grupo Alfa",
+      "orden": 1
+    },
+    {
+      "id": "grupo-2-2",
+      "salon_id": "salon-2",
+      "nombre": "Grupo Beta",
+      "orden": 2
+    },
+    {
+      "id": "grupo-2-3",
+      "salon_id": "salon-2",
+      "nombre": "Grupo Gamma",
+      "orden": 3
+    },
+    {
+      "id": "grupo-2-4",
+      "salon_id": "salon-2",
+      "nombre": "Grupo Delta",
+      "orden": 4
+    },
+    {
+      "id": "grupo-3-1",
+      "salon_id": "salon-3",
+      "nombre": "Grupo Alfa",
+      "orden": 1
+    },
+    {
+      "id": "grupo-3-2",
+      "salon_id": "salon-3",
+      "nombre": "Grupo Beta",
+      "orden": 2
+    },
+    {
+      "id": "grupo-3-3",
+      "salon_id": "salon-3",
+      "nombre": "Grupo Gamma",
+      "orden": 3
+    },
+    {
+      "id": "grupo-3-4",
+      "salon_id": "salon-3",
+      "nombre": "Grupo Delta",
+      "orden": 4
+    },
+    {
+      "id": "grupo-4-1",
+      "salon_id": "salon-4",
+      "nombre": "Grupo Alfa",
+      "orden": 1
+    },
+    {
+      "id": "grupo-4-2",
+      "salon_id": "salon-4",
+      "nombre": "Grupo Beta",
+      "orden": 2
+    },
+    {
+      "id": "grupo-4-3",
+      "salon_id": "salon-4",
+      "nombre": "Grupo Gamma",
+      "orden": 3
+    },
+    {
+      "id": "grupo-4-4",
+      "salon_id": "salon-4",
+      "nombre": "Grupo Delta",
+      "orden": 4
+    }
+  ],
+  "alumnos": [
+    {
+      "id": "alumno-1",
+      "nombre": "Sofía Mendoza Ríos",
+      "grupo_id": "grupo-1-1",
+      "codigo": "1A-01",
+      "activo": true
+    },
+    {
+      "id": "alumno-2",
+      "nombre": "Mateo Vargas Quispe",
+      "grupo_id": "grupo-1-1",
+      "codigo": "1A-02",
+      "activo": true
+    },
+    {
+      "id": "alumno-3",
+      "nombre": "Valentina Torres León",
+      "grupo_id": "grupo-1-1",
+      "codigo": "1A-03",
+      "activo": true
+    },
+    {
+      "id": "alumno-4",
+      "nombre": "Sebastián Paredes Cruz",
+      "grupo_id": "grupo-1-1",
+      "codigo": "1A-04",
+      "activo": true
+    },
+    {
+      "id": "alumno-5",
+      "nombre": "Camila Rojas Herrera",
+      "grupo_id": "grupo-1-2",
+      "codigo": "1A-05",
+      "activo": true
+    },
+    {
+      "id": "alumno-6",
+      "nombre": "Diego Castillo Flores",
+      "grupo_id": "grupo-1-2",
+      "codigo": "1A-06",
+      "activo": true
+    },
+    {
+      "id": "alumno-7",
+      "nombre": "Lucía Morales Díaz",
+      "grupo_id": "grupo-1-2",
+      "codigo": "1A-07",
+      "activo": true
+    },
+    {
+      "id": "alumno-8",
+      "nombre": "Alejandro Navarro Silva",
+      "grupo_id": "grupo-1-2",
+      "codigo": "1A-08",
+      "activo": true
+    },
+    {
+      "id": "alumno-9",
+      "nombre": "Isabella Chávez Ortiz",
+      "grupo_id": "grupo-1-3",
+      "codigo": "1A-09",
+      "activo": true
+    },
+    {
+      "id": "alumno-10",
+      "nombre": "Santiago Reyes Medina",
+      "grupo_id": "grupo-1-3",
+      "codigo": "1A-10",
+      "activo": true
+    },
+    {
+      "id": "alumno-11",
+      "nombre": "Martina Guzmán Vega",
+      "grupo_id": "grupo-1-3",
+      "codigo": "1A-11",
+      "activo": true
+    },
+    {
+      "id": "alumno-12",
+      "nombre": "Nicolás Salazar Romero",
+      "grupo_id": "grupo-1-3",
+      "codigo": "1A-12",
+      "activo": true
+    },
+    {
+      "id": "alumno-13",
+      "nombre": "Valeria Aguilar Castro",
+      "grupo_id": "grupo-1-4",
+      "codigo": "1A-13",
+      "activo": true
+    },
+    {
+      "id": "alumno-14",
+      "nombre": "Joaquín Delgado Peña",
+      "grupo_id": "grupo-1-4",
+      "codigo": "1A-14",
+      "activo": true
+    },
+    {
+      "id": "alumno-15",
+      "nombre": "Paula Domínguez Ramos",
+      "grupo_id": "grupo-1-4",
+      "codigo": "1A-15",
+      "activo": true
+    },
+    {
+      "id": "alumno-16",
+      "nombre": "Emiliano Soto Cabrera",
+      "grupo_id": "grupo-1-4",
+      "codigo": "1A-16",
+      "activo": true
+    },
+    {
+      "id": "alumno-17",
+      "nombre": "Mariana León Córdoba",
+      "grupo_id": "grupo-2-1",
+      "codigo": "1B-01",
+      "activo": true
+    },
+    {
+      "id": "alumno-18",
+      "nombre": "Lucas Benítez Ibarra",
+      "grupo_id": "grupo-2-1",
+      "codigo": "1B-02",
+      "activo": true
+    },
+    {
+      "id": "alumno-19",
+      "nombre": "Antonella Campos Vera",
+      "grupo_id": "grupo-2-1",
+      "codigo": "1B-03",
+      "activo": true
+    },
+    {
+      "id": "alumno-20",
+      "nombre": "Tomás Ortega Fuentes",
+      "grupo_id": "grupo-2-1",
+      "codigo": "1B-04",
+      "activo": true
+    },
+    {
+      "id": "alumno-21",
+      "nombre": "Gabriela Núñez Paredes",
+      "grupo_id": "grupo-2-2",
+      "codigo": "1B-05",
+      "activo": true
+    },
+    {
+      "id": "alumno-22",
+      "nombre": "Daniel Serrano Molina",
+      "grupo_id": "grupo-2-2",
+      "codigo": "1B-06",
+      "activo": true
+    },
+    {
+      "id": "alumno-23",
+      "nombre": "Renata Espinosa Ponce",
+      "grupo_id": "grupo-2-2",
+      "codigo": "1B-07",
+      "activo": true
+    },
+    {
+      "id": "alumno-24",
+      "nombre": "Matías Cabrera Luna",
+      "grupo_id": "grupo-2-2",
+      "codigo": "1B-08",
+      "activo": true
+    },
+    {
+      "id": "alumno-25",
+      "nombre": "Ximena Peña Acosta",
+      "grupo_id": "grupo-2-3",
+      "codigo": "1B-09",
+      "activo": true
+    },
+    {
+      "id": "alumno-26",
+      "nombre": "Samuel Flores Guerrero",
+      "grupo_id": "grupo-2-3",
+      "codigo": "1B-10",
+      "activo": true
+    },
+    {
+      "id": "alumno-27",
+      "nombre": "Victoria Romero Méndez",
+      "grupo_id": "grupo-2-3",
+      "codigo": "1B-11",
+      "activo": true
+    },
+    {
+      "id": "alumno-28",
+      "nombre": "Benjamín Cortés Carrillo",
+      "grupo_id": "grupo-2-3",
+      "codigo": "1B-12",
+      "activo": true
+    },
+    {
+      "id": "alumno-29",
+      "nombre": "Fernanda Herrera Lozano",
+      "grupo_id": "grupo-2-4",
+      "codigo": "1B-13",
+      "activo": true
+    },
+    {
+      "id": "alumno-30",
+      "nombre": "Thiago Medina Bravo",
+      "grupo_id": "grupo-2-4",
+      "codigo": "1B-14",
+      "activo": true
+    },
+    {
+      "id": "alumno-31",
+      "nombre": "Elena Silva Pacheco",
+      "grupo_id": "grupo-2-4",
+      "codigo": "1B-15",
+      "activo": true
+    },
+    {
+      "id": "alumno-32",
+      "nombre": "Bruno Castro Miranda",
+      "grupo_id": "grupo-2-4",
+      "codigo": "1B-16",
+      "activo": true
+    },
+    {
+      "id": "alumno-33",
+      "nombre": "Abril Ortiz Navarro",
+      "grupo_id": "grupo-3-1",
+      "codigo": "2A-01",
+      "activo": true
+    },
+    {
+      "id": "alumno-34",
+      "nombre": "Gael Vega Morales",
+      "grupo_id": "grupo-3-1",
+      "codigo": "2A-02",
+      "activo": true
+    },
+    {
+      "id": "alumno-35",
+      "nombre": "Julieta Cruz Delgado",
+      "grupo_id": "grupo-3-1",
+      "codigo": "2A-03",
+      "activo": true
+    },
+    {
+      "id": "alumno-36",
+      "nombre": "Liam Ríos Mendoza",
+      "grupo_id": "grupo-3-1",
+      "codigo": "2A-04",
+      "activo": true
+    },
+    {
+      "id": "alumno-37",
+      "nombre": "Regina Flores Rojas",
+      "grupo_id": "grupo-3-2",
+      "codigo": "2A-05",
+      "activo": true
+    },
+    {
+      "id": "alumno-38",
+      "nombre": "Iker Díaz Torres",
+      "grupo_id": "grupo-3-2",
+      "codigo": "2A-06",
+      "activo": true
+    },
+    {
+      "id": "alumno-39",
+      "nombre": "Sara Guzmán Salazar",
+      "grupo_id": "grupo-3-2",
+      "codigo": "2A-07",
+      "activo": true
+    },
+    {
+      "id": "alumno-40",
+      "nombre": "Dylan Reyes Aguilar",
+      "grupo_id": "grupo-3-2",
+      "codigo": "2A-08",
+      "activo": true
+    },
+    {
+      "id": "alumno-41",
+      "nombre": "Catalina Molina Soto",
+      "grupo_id": "grupo-3-3",
+      "codigo": "2A-09",
+      "activo": true
+    },
+    {
+      "id": "alumno-42",
+      "nombre": "Hugo Ponce Benítez",
+      "grupo_id": "grupo-3-3",
+      "codigo": "2A-10",
+      "activo": true
+    },
+    {
+      "id": "alumno-43",
+      "nombre": "Mía Acosta Espinosa",
+      "grupo_id": "grupo-3-3",
+      "codigo": "2A-11",
+      "activo": true
+    },
+    {
+      "id": "alumno-44",
+      "nombre": "Leo Guerrero Núñez",
+      "grupo_id": "grupo-3-3",
+      "codigo": "2A-12",
+      "activo": true
+    },
+    {
+      "id": "alumno-45",
+      "nombre": "Zoe Méndez Ortega",
+      "grupo_id": "grupo-3-4",
+      "codigo": "2A-13",
+      "activo": true
+    },
+    {
+      "id": "alumno-46",
+      "nombre": "Noa Carrillo Campos",
+      "grupo_id": "grupo-3-4",
+      "codigo": "2A-14",
+      "activo": true
+    },
+    {
+      "id": "alumno-47",
+      "nombre": "Alma Lozano Serrano",
+      "grupo_id": "grupo-3-4",
+      "codigo": "2A-15",
+      "activo": true
+    },
+    {
+      "id": "alumno-48",
+      "nombre": "Ian Bravo Cabrera",
+      "grupo_id": "grupo-3-4",
+      "codigo": "2A-16",
+      "activo": true
+    },
+    {
+      "id": "alumno-49",
+      "nombre": "Aitana Miranda Cortés",
+      "grupo_id": "grupo-4-1",
+      "codigo": "2B-01",
+      "activo": true
+    },
+    {
+      "id": "alumno-50",
+      "nombre": "Elías Pacheco Herrera",
+      "grupo_id": "grupo-4-1",
+      "codigo": "2B-02",
+      "activo": true
+    },
+    {
+      "id": "alumno-51",
+      "nombre": "Olivia Navarro Medina",
+      "grupo_id": "grupo-4-1",
+      "codigo": "2B-03",
+      "activo": true
+    },
+    {
+      "id": "alumno-52",
+      "nombre": "Axel Morales Silva",
+      "grupo_id": "grupo-4-2",
+      "codigo": "2B-05",
+      "activo": true
+    },
+    {
+      "id": "alumno-53",
+      "nombre": "Clara Delgado Castro",
+      "grupo_id": "grupo-4-2",
+      "codigo": "2B-06",
+      "activo": true
+    },
+    {
+      "id": "alumno-54",
+      "nombre": "Simón Mendoza Ortiz",
+      "grupo_id": "grupo-4-2",
+      "codigo": "2B-07",
+      "activo": true
+    },
+    {
+      "id": "alumno-55",
+      "nombre": "Nora Rojas Vega",
+      "grupo_id": "grupo-4-3",
+      "codigo": "2B-09",
+      "activo": true
+    },
+    {
+      "id": "alumno-56",
+      "nombre": "Óscar Torres Cruz",
+      "grupo_id": "grupo-4-3",
+      "codigo": "2B-10",
+      "activo": true
+    },
+    {
+      "id": "alumno-57",
+      "nombre": "Irene Salazar Ríos",
+      "grupo_id": "grupo-4-3",
+      "codigo": "2B-11",
+      "activo": true
+    },
+    {
+      "id": "alumno-58",
+      "nombre": "Marco Aguilar Flores",
+      "grupo_id": "grupo-4-4",
+      "codigo": "2B-13",
+      "activo": true
+    },
+    {
+      "id": "alumno-59",
+      "nombre": "Lola Soto Díaz",
+      "grupo_id": "grupo-4-4",
+      "codigo": "2B-14",
+      "activo": true
+    },
+    {
+      "id": "alumno-60",
+      "nombre": "Raúl Benítez Guzmán",
+      "grupo_id": "grupo-4-4",
+      "codigo": "2B-15",
+      "activo": true
+    }
+  ],
+  "puntuaciones": [
+    {
+      "id": "punt-1",
+      "alumno_id": "alumno-1",
+      "puntos": 3,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-10-10T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-2",
+      "alumno_id": "alumno-1",
+      "puntos": 3,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-09-27T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-3",
+      "alumno_id": "alumno-1",
+      "puntos": 3,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-09-10T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-4",
+      "alumno_id": "alumno-1",
+      "puntos": 3,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-08-26T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-5",
+      "alumno_id": "alumno-1",
+      "puntos": 3,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-08-06T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-6",
+      "alumno_id": "alumno-2",
+      "puntos": 5,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-10-12T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-7",
+      "alumno_id": "alumno-2",
+      "puntos": 5,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-09-23T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-8",
+      "alumno_id": "alumno-2",
+      "puntos": 5,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-08-28T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-9",
+      "alumno_id": "alumno-3",
+      "puntos": 4,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-10-13T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-10",
+      "alumno_id": "alumno-3",
+      "puntos": 4,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-10-06T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-11",
+      "alumno_id": "alumno-3",
+      "puntos": 3,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-09-17T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-12",
+      "alumno_id": "alumno-3",
+      "puntos": 2,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-08-31T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-13",
+      "alumno_id": "alumno-3",
+      "puntos": 2,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-08-10T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-14",
+      "alumno_id": "alumno-4",
+      "puntos": 3,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-10-05T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-15",
+      "alumno_id": "alumno-4",
+      "puntos": 3,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-09-20T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-16",
+      "alumno_id": "alumno-4",
+      "puntos": 3,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-09-05T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-17",
+      "alumno_id": "alumno-4",
+      "puntos": 3,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-08-16T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-18",
+      "alumno_id": "alumno-4",
+      "puntos": 3,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-07-22T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-19",
+      "alumno_id": "alumno-5",
+      "puntos": 2,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-10-03T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-20",
+      "alumno_id": "alumno-5",
+      "puntos": 4,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-09-09T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-21",
+      "alumno_id": "alumno-5",
+      "puntos": 1,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-07-17T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-22",
+      "alumno_id": "alumno-6",
+      "puntos": 4,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-10-13T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-23",
+      "alumno_id": "alumno-6",
+      "puntos": 1,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-09-04T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-24",
+      "alumno_id": "alumno-6",
+      "puntos": 3,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-07-10T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-25",
+      "alumno_id": "alumno-7",
+      "puntos": 1,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-10-10T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-26",
+      "alumno_id": "alumno-7",
+      "puntos": 3,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-08-30T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-27",
+      "alumno_id": "alumno-7",
+      "puntos": 5,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-07-03T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-28",
+      "alumno_id": "alumno-8",
+      "puntos": 3,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-10-07T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-29",
+      "alumno_id": "alumno-8",
+      "puntos": 5,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-08-25T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-30",
+      "alumno_id": "alumno-8",
+      "puntos": 2,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-06-26T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-31",
+      "alumno_id": "alumno-9",
+      "puntos": 5,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-10-04T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-32",
+      "alumno_id": "alumno-9",
+      "puntos": 2,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-08-20T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-33",
+      "alumno_id": "alumno-9",
+      "puntos": 4,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-06-19T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-34",
+      "alumno_id": "alumno-10",
+      "puntos": 2,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-10-14T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-35",
+      "alumno_id": "alumno-10",
+      "puntos": 4,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-09-29T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-36",
+      "alumno_id": "alumno-10",
+      "puntos": 1,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-08-09T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-37",
+      "alumno_id": "alumno-11",
+      "puntos": 4,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-10-11T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-38",
+      "alumno_id": "alumno-11",
+      "puntos": 1,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-09-24T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-39",
+      "alumno_id": "alumno-11",
+      "puntos": 3,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-08-02T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-40",
+      "alumno_id": "alumno-12",
+      "puntos": 1,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-10-08T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-41",
+      "alumno_id": "alumno-12",
+      "puntos": 3,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-09-19T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-42",
+      "alumno_id": "alumno-12",
+      "puntos": 5,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-07-26T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-43",
+      "alumno_id": "alumno-13",
+      "puntos": 3,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-10-05T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-44",
+      "alumno_id": "alumno-13",
+      "puntos": 5,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-09-14T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-45",
+      "alumno_id": "alumno-13",
+      "puntos": 2,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-07-19T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-46",
+      "alumno_id": "alumno-14",
+      "puntos": 5,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-10-15T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-47",
+      "alumno_id": "alumno-14",
+      "puntos": 2,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-09-09T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-48",
+      "alumno_id": "alumno-14",
+      "puntos": 4,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-07-12T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-49",
+      "alumno_id": "alumno-15",
+      "puntos": 2,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-10-12T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-50",
+      "alumno_id": "alumno-15",
+      "puntos": 4,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-09-04T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-51",
+      "alumno_id": "alumno-15",
+      "puntos": 1,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-07-05T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-52",
+      "alumno_id": "alumno-16",
+      "puntos": 4,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-10-09T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-53",
+      "alumno_id": "alumno-16",
+      "puntos": 1,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-08-30T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-54",
+      "alumno_id": "alumno-16",
+      "puntos": 3,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-06-28T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-55",
+      "alumno_id": "alumno-17",
+      "puntos": 1,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-10-06T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-56",
+      "alumno_id": "alumno-17",
+      "puntos": 3,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-08-25T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-57",
+      "alumno_id": "alumno-17",
+      "puntos": 5,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-06-21T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-58",
+      "alumno_id": "alumno-18",
+      "puntos": 3,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-10-03T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-59",
+      "alumno_id": "alumno-18",
+      "puntos": 5,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-08-20T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-60",
+      "alumno_id": "alumno-18",
+      "puntos": 2,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-08-11T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-61",
+      "alumno_id": "alumno-19",
+      "puntos": 5,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-10-13T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-62",
+      "alumno_id": "alumno-19",
+      "puntos": 2,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-09-29T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-63",
+      "alumno_id": "alumno-19",
+      "puntos": 4,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-08-04T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-64",
+      "alumno_id": "alumno-20",
+      "puntos": 2,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-10-10T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-65",
+      "alumno_id": "alumno-20",
+      "puntos": 4,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-09-24T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-66",
+      "alumno_id": "alumno-20",
+      "puntos": 1,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-07-28T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-67",
+      "alumno_id": "alumno-21",
+      "puntos": 4,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-10-07T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-68",
+      "alumno_id": "alumno-21",
+      "puntos": 1,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-09-19T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-69",
+      "alumno_id": "alumno-21",
+      "puntos": 3,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-07-21T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-70",
+      "alumno_id": "alumno-22",
+      "puntos": 1,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-10-04T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-71",
+      "alumno_id": "alumno-22",
+      "puntos": 3,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-09-14T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-72",
+      "alumno_id": "alumno-22",
+      "puntos": 5,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-07-14T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-73",
+      "alumno_id": "alumno-23",
+      "puntos": 3,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-10-14T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-74",
+      "alumno_id": "alumno-23",
+      "puntos": 5,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-09-09T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-75",
+      "alumno_id": "alumno-23",
+      "puntos": 2,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-07-07T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-76",
+      "alumno_id": "alumno-24",
+      "puntos": 5,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-10-11T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-77",
+      "alumno_id": "alumno-24",
+      "puntos": 2,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-09-04T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-78",
+      "alumno_id": "alumno-24",
+      "puntos": 4,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-06-30T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-79",
+      "alumno_id": "alumno-25",
+      "puntos": 2,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-10-08T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-80",
+      "alumno_id": "alumno-25",
+      "puntos": 4,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-08-30T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-81",
+      "alumno_id": "alumno-25",
+      "puntos": 1,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-06-23T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-82",
+      "alumno_id": "alumno-26",
+      "puntos": 4,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-10-05T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-83",
+      "alumno_id": "alumno-26",
+      "puntos": 1,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-08-25T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-84",
+      "alumno_id": "alumno-26",
+      "puntos": 3,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-08-13T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-85",
+      "alumno_id": "alumno-27",
+      "puntos": 1,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-10-15T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-86",
+      "alumno_id": "alumno-27",
+      "puntos": 3,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-08-20T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-87",
+      "alumno_id": "alumno-27",
+      "puntos": 5,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-08-06T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-88",
+      "alumno_id": "alumno-28",
+      "puntos": 3,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-10-12T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-89",
+      "alumno_id": "alumno-28",
+      "puntos": 5,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-09-29T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-90",
+      "alumno_id": "alumno-28",
+      "puntos": 2,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-07-30T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-91",
+      "alumno_id": "alumno-29",
+      "puntos": 5,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-10-09T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-92",
+      "alumno_id": "alumno-29",
+      "puntos": 2,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-09-24T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-93",
+      "alumno_id": "alumno-29",
+      "puntos": 4,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-07-23T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-94",
+      "alumno_id": "alumno-30",
+      "puntos": 2,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-10-06T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-95",
+      "alumno_id": "alumno-30",
+      "puntos": 4,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-09-19T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-96",
+      "alumno_id": "alumno-30",
+      "puntos": 1,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-07-16T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-97",
+      "alumno_id": "alumno-31",
+      "puntos": 4,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-10-03T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-98",
+      "alumno_id": "alumno-31",
+      "puntos": 1,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-09-14T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-99",
+      "alumno_id": "alumno-31",
+      "puntos": 3,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-07-09T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-100",
+      "alumno_id": "alumno-32",
+      "puntos": 1,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-10-13T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-101",
+      "alumno_id": "alumno-32",
+      "puntos": 3,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-09-09T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-102",
+      "alumno_id": "alumno-32",
+      "puntos": 5,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-07-02T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-103",
+      "alumno_id": "alumno-33",
+      "puntos": 3,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-10-10T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-104",
+      "alumno_id": "alumno-33",
+      "puntos": 5,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-09-04T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-105",
+      "alumno_id": "alumno-33",
+      "puntos": 2,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-06-25T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-106",
+      "alumno_id": "alumno-34",
+      "puntos": 5,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-10-07T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-107",
+      "alumno_id": "alumno-34",
+      "puntos": 2,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-08-30T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-108",
+      "alumno_id": "alumno-34",
+      "puntos": 4,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-06-18T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-109",
+      "alumno_id": "alumno-35",
+      "puntos": 2,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-10-04T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-110",
+      "alumno_id": "alumno-35",
+      "puntos": 4,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-08-25T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-111",
+      "alumno_id": "alumno-35",
+      "puntos": 1,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-08-08T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-112",
+      "alumno_id": "alumno-36",
+      "puntos": 4,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-10-14T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-113",
+      "alumno_id": "alumno-36",
+      "puntos": 1,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-08-20T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-114",
+      "alumno_id": "alumno-36",
+      "puntos": 3,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-08-01T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-115",
+      "alumno_id": "alumno-37",
+      "puntos": 1,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-10-11T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-116",
+      "alumno_id": "alumno-37",
+      "puntos": 3,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-09-29T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-117",
+      "alumno_id": "alumno-37",
+      "puntos": 5,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-07-25T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-118",
+      "alumno_id": "alumno-38",
+      "puntos": 3,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-10-08T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-119",
+      "alumno_id": "alumno-38",
+      "puntos": 5,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-09-24T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-120",
+      "alumno_id": "alumno-38",
+      "puntos": 2,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-07-18T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-121",
+      "alumno_id": "alumno-39",
+      "puntos": 5,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-10-05T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-122",
+      "alumno_id": "alumno-39",
+      "puntos": 2,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-09-19T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-123",
+      "alumno_id": "alumno-39",
+      "puntos": 4,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-07-11T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-124",
+      "alumno_id": "alumno-40",
+      "puntos": 2,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-10-15T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-125",
+      "alumno_id": "alumno-40",
+      "puntos": 4,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-09-14T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-126",
+      "alumno_id": "alumno-40",
+      "puntos": 1,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-07-04T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-127",
+      "alumno_id": "alumno-41",
+      "puntos": 4,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-10-12T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-128",
+      "alumno_id": "alumno-41",
+      "puntos": 1,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-09-09T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-129",
+      "alumno_id": "alumno-41",
+      "puntos": 3,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-06-27T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-130",
+      "alumno_id": "alumno-42",
+      "puntos": 1,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-10-09T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-131",
+      "alumno_id": "alumno-42",
+      "puntos": 3,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-09-04T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-132",
+      "alumno_id": "alumno-42",
+      "puntos": 5,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-06-20T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-133",
+      "alumno_id": "alumno-43",
+      "puntos": 3,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-10-06T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-134",
+      "alumno_id": "alumno-43",
+      "puntos": 5,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-08-30T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-135",
+      "alumno_id": "alumno-43",
+      "puntos": 2,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-08-10T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-136",
+      "alumno_id": "alumno-44",
+      "puntos": 5,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-10-03T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-137",
+      "alumno_id": "alumno-44",
+      "puntos": 2,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-08-25T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-138",
+      "alumno_id": "alumno-44",
+      "puntos": 4,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-08-03T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-139",
+      "alumno_id": "alumno-45",
+      "puntos": 2,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-10-13T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-140",
+      "alumno_id": "alumno-45",
+      "puntos": 4,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-08-20T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-141",
+      "alumno_id": "alumno-45",
+      "puntos": 1,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-07-27T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-142",
+      "alumno_id": "alumno-46",
+      "puntos": 4,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-10-10T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-143",
+      "alumno_id": "alumno-46",
+      "puntos": 1,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-09-29T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-144",
+      "alumno_id": "alumno-46",
+      "puntos": 3,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-07-20T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-145",
+      "alumno_id": "alumno-47",
+      "puntos": 1,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-10-07T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-146",
+      "alumno_id": "alumno-47",
+      "puntos": 3,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-09-24T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-147",
+      "alumno_id": "alumno-47",
+      "puntos": 5,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-07-13T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-148",
+      "alumno_id": "alumno-48",
+      "puntos": 3,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-10-04T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-149",
+      "alumno_id": "alumno-48",
+      "puntos": 5,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-09-19T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-150",
+      "alumno_id": "alumno-48",
+      "puntos": 2,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-07-06T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-151",
+      "alumno_id": "alumno-49",
+      "puntos": 5,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-10-14T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-152",
+      "alumno_id": "alumno-49",
+      "puntos": 2,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-09-14T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-153",
+      "alumno_id": "alumno-49",
+      "puntos": 4,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-06-29T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-154",
+      "alumno_id": "alumno-50",
+      "puntos": 2,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-10-11T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-155",
+      "alumno_id": "alumno-50",
+      "puntos": 4,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-09-09T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-156",
+      "alumno_id": "alumno-50",
+      "puntos": 1,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-06-22T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-157",
+      "alumno_id": "alumno-51",
+      "puntos": 4,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-10-08T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-158",
+      "alumno_id": "alumno-51",
+      "puntos": 1,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-09-04T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-159",
+      "alumno_id": "alumno-51",
+      "puntos": 3,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-08-12T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-160",
+      "alumno_id": "alumno-52",
+      "puntos": 1,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-10-05T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-161",
+      "alumno_id": "alumno-52",
+      "puntos": 3,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-08-30T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-162",
+      "alumno_id": "alumno-52",
+      "puntos": 5,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-08-05T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-163",
+      "alumno_id": "alumno-53",
+      "puntos": 3,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-10-15T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-164",
+      "alumno_id": "alumno-53",
+      "puntos": 5,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-08-25T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-165",
+      "alumno_id": "alumno-53",
+      "puntos": 2,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-07-29T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-166",
+      "alumno_id": "alumno-54",
+      "puntos": 5,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-10-12T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-167",
+      "alumno_id": "alumno-54",
+      "puntos": 2,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-08-20T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-168",
+      "alumno_id": "alumno-54",
+      "puntos": 4,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-07-22T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-169",
+      "alumno_id": "alumno-55",
+      "puntos": 2,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-10-09T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-170",
+      "alumno_id": "alumno-55",
+      "puntos": 4,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-09-29T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-171",
+      "alumno_id": "alumno-55",
+      "puntos": 1,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-07-15T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-172",
+      "alumno_id": "alumno-56",
+      "puntos": 4,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-10-06T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-173",
+      "alumno_id": "alumno-56",
+      "puntos": 1,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-09-24T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-174",
+      "alumno_id": "alumno-56",
+      "puntos": 3,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-07-08T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-175",
+      "alumno_id": "alumno-57",
+      "puntos": 1,
+      "comentario": "Buena pregunta que enriqueció la clase",
+      "fecha": "2026-10-03T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-176",
+      "alumno_id": "alumno-57",
+      "puntos": 3,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-09-19T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-177",
+      "alumno_id": "alumno-57",
+      "puntos": 5,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-07-01T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-178",
+      "alumno_id": "alumno-58",
+      "puntos": 3,
+      "comentario": "Explicación precisa frente al salón",
+      "fecha": "2026-10-13T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-179",
+      "alumno_id": "alumno-58",
+      "puntos": 5,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-09-14T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-180",
+      "alumno_id": "alumno-58",
+      "puntos": 2,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-06-24T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-181",
+      "alumno_id": "alumno-59",
+      "puntos": 5,
+      "comentario": "Completó todos los ejercicios de repaso",
+      "fecha": "2026-10-10T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-182",
+      "alumno_id": "alumno-59",
+      "puntos": 2,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-09-09T12:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-183",
+      "alumno_id": "alumno-59",
+      "puntos": 4,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-08-14T10:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-184",
+      "alumno_id": "alumno-60",
+      "puntos": 2,
+      "comentario": "Iniciativa sobresaliente en el laboratorio",
+      "fecha": "2026-10-07T08:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-185",
+      "alumno_id": "alumno-60",
+      "puntos": 4,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-09-04T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-186",
+      "alumno_id": "alumno-60",
+      "puntos": 1,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-08-07T09:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": false,
+      "motivo_anulacion": null
+    },
+    {
+      "id": "punt-187",
+      "alumno_id": "alumno-6",
+      "puntos": 1,
+      "comentario": "Participación destacada en pizarra",
+      "fecha": "2026-10-11T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": true,
+      "motivo_anulacion": "Registro duplicado por error de clic"
+    },
+    {
+      "id": "punt-188",
+      "alumno_id": "alumno-13",
+      "puntos": 2,
+      "comentario": "Excelente trabajo en equipo durante la práctica",
+      "fecha": "2026-10-04T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": true,
+      "motivo_anulacion": "Asignado al alumno equivocado durante el pase de lista"
+    },
+    {
+      "id": "punt-189",
+      "alumno_id": "alumno-22",
+      "puntos": 3,
+      "comentario": "Resolvió el ejercicio reto antes del tiempo",
+      "fecha": "2026-09-27T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": true,
+      "motivo_anulacion": "Corrección tras revisión de la actividad"
+    },
+    {
+      "id": "punt-190",
+      "alumno_id": "alumno-31",
+      "puntos": 4,
+      "comentario": "Aporte claro y ordenado en el debate",
+      "fecha": "2026-09-20T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": true,
+      "motivo_anulacion": "Puntuación de prueba ingresada fuera de sesión"
+    },
+    {
+      "id": "punt-191",
+      "alumno_id": "alumno-42",
+      "puntos": 5,
+      "comentario": "Ayudó a sus compañeros a depurar la solución",
+      "fecha": "2026-09-13T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": true,
+      "motivo_anulacion": "Actividad reprogramada para la siguiente semana"
+    },
+    {
+      "id": "punt-192",
+      "alumno_id": "alumno-53",
+      "puntos": 1,
+      "comentario": "Entrega puntual de la actividad semanal",
+      "fecha": "2026-09-06T11:00:00.000Z",
+      "autor": "Profesor",
+      "anulada": true,
+      "motivo_anulacion": "Error de lectura en el código del alumno"
+    }
+  ],
+  "productos": [
+    {
+      "id": "prod-1",
+      "nombre": "ChatGPT Plus (1 mes)",
+      "categoria": "ia",
+      "descripcion": "Acceso individual mensual con modelos avanzados y análisis de archivos.",
+      "precio": 20,
+      "activo": true,
+      "orden": 1,
+      "imagen_url": null
+    },
+    {
+      "id": "prod-2",
+      "nombre": "Claude Pro (1 mes)",
+      "categoria": "ia",
+      "descripcion": "Suscripción mensual ideal para redacción, código y análisis extenso.",
+      "precio": 20,
+      "activo": true,
+      "orden": 2,
+      "imagen_url": null
+    },
+    {
+      "id": "prod-3",
+      "nombre": "Gemini Advanced (1 mes)",
+      "categoria": "ia",
+      "descripcion": "Plan mensual con contexto amplio e integración con herramientas Google.",
+      "precio": 19,
+      "activo": true,
+      "orden": 3,
+      "imagen_url": null
+    },
+    {
+      "id": "prod-4",
+      "nombre": "Perplexity Pro (1 mes)",
+      "categoria": "ia",
+      "descripcion": "Buscador conversacional con fuentes verificadas para trabajos de clase.",
+      "precio": 18,
+      "activo": true,
+      "orden": 4,
+      "imagen_url": null
+    },
+    {
+      "id": "prod-5",
+      "nombre": "Netflix Estándar (1 mes)",
+      "categoria": "streaming",
+      "descripcion": "Perfil mensual en Full HD para series, documentales y películas.",
+      "precio": 12,
+      "activo": true,
+      "orden": 5,
+      "imagen_url": null
+    },
+    {
+      "id": "prod-6",
+      "nombre": "Disney+ Premium (1 mes)",
+      "categoria": "streaming",
+      "descripcion": "Catálogo completo de Disney, Pixar, Marvel, Star Wars y deportes.",
+      "precio": 11,
+      "activo": true,
+      "orden": 6,
+      "imagen_url": null
+    },
+    {
+      "id": "prod-7",
+      "nombre": "Spotify Individual (1 mes)",
+      "categoria": "streaming",
+      "descripcion": "Música y pódcasts sin anuncios con descargas offline.",
+      "precio": 6,
+      "activo": true,
+      "orden": 7,
+      "imagen_url": null
+    },
+    {
+      "id": "prod-8",
+      "nombre": "YouTube Premium (1 mes)",
+      "categoria": "streaming",
+      "descripcion": "Videos sin anuncios, reproducción en segundo plano y YouTube Music.",
+      "precio": 8,
+      "activo": true,
+      "orden": 8,
+      "imagen_url": null
+    },
+    {
+      "id": "prod-9",
+      "nombre": "Free Fire — 520 Diamantes",
+      "categoria": "recargas",
+      "descripcion": "Recarga directa por ID de jugador. Indica tu ID en la nota del pedido.",
+      "precio": 5,
+      "activo": true,
+      "orden": 9,
+      "imagen_url": null
+    },
+    {
+      "id": "prod-10",
+      "nombre": "Free Fire — 1060 Diamantes",
+      "categoria": "recargas",
+      "descripcion": "Paquete de 1060 diamantes directo a tu cuenta por ID de jugador.",
+      "precio": 10,
+      "activo": true,
+      "orden": 10,
+      "imagen_url": null
+    },
+    {
+      "id": "prod-11",
+      "nombre": "PUBG Mobile — 660 UC",
+      "categoria": "recargas",
+      "descripcion": "Recarga oficial de 660 Unknown Cash usando tu ID de personaje.",
+      "precio": 10,
+      "activo": true,
+      "orden": 11,
+      "imagen_url": null
+    },
+    {
+      "id": "prod-12",
+      "nombre": "Roblox — 800 Robux",
+      "categoria": "recargas",
+      "descripcion": "Código o recarga de 800 Robux para experiencias y avatar.",
+      "precio": 10,
+      "activo": true,
+      "orden": 12,
+      "imagen_url": null
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "pedido-1",
+      "producto_id": "prod-1",
+      "cantidad": 1,
+      "alias_alumno": "Sofía Mendoza",
+      "nota": "Para repasar ejercicios de programación",
+      "estado": "pendiente",
+      "creado_en": "2026-10-14T10:00:00.000Z",
+      "actualizado_en": "2026-10-14T10:00:00.000Z"
+    },
+    {
+      "id": "pedido-2",
+      "producto_id": "prod-9",
+      "cantidad": 1,
+      "alias_alumno": "Mateo Vargas",
+      "nota": "ID jugador: 284910374",
+      "estado": "en_preparacion",
+      "creado_en": "2026-10-12T08:00:00.000Z",
+      "actualizado_en": "2026-10-13T11:00:00.000Z"
+    },
+    {
+      "id": "pedido-3",
+      "producto_id": "prod-7",
+      "cantidad": 1,
+      "alias_alumno": "Camila Rojas",
+      "nota": "Renovación mensual",
+      "estado": "entregado",
+      "creado_en": "2026-10-07T09:00:00.000Z",
+      "actualizado_en": "2026-10-08T10:00:00.000Z"
+    },
+    {
+      "id": "pedido-4",
+      "producto_id": "prod-5",
+      "cantidad": 1,
+      "alias_alumno": "Diego Castillo",
+      "nota": "Cambio de plan solicitado por el alumno",
+      "estado": "cancelado",
+      "creado_en": "2026-10-03T07:00:00.000Z",
+      "actualizado_en": "2026-10-04T11:00:00.000Z"
+    }
+  ],
+  "perfilProfesor": {
+    "id": "profesor-1",
+    "nombre": "Prof. Andrés Rivera",
+    "bio": "Docente apasionado por la tecnología, las matemáticas aplicadas y el aprendizaje basado en retos. Creo en un aula participativa donde cada intervención suma, los errores son parte del proceso y siempre hay espacio para compartir intereses fuera de la pizarra.",
+    "pasiones": [
+      "Enseñanza práctica",
+      "Inteligencia artificial aplicada",
+      "Desarrollo web",
+      "Resolución de problemas"
+    ],
+    "hobbies": [
+      "Lectura de ciencia ficción",
+      "Armar teclados mecánicos",
+      "Fotografía urbana",
+      "Ciclismo de fin de semana"
+    ],
+    "juegos": [
+      "The Legend of Zelda: Tears of the Kingdom",
+      "Hades",
+      "Ajedrez rápido",
+      "Rocket League"
+    ],
+    "foto_url": null,
+    "extra": {
+      "galeria": []
+    }
+  }
+}

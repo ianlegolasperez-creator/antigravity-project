@@ -5,10 +5,6 @@ import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { AlertIcon, CheckIcon } from "@/components/icons";
 import { useDemoSnapshot } from "@/components/useDemoSnapshot";
-import {
-  cambiarEstadoPedidoAction,
-  eliminarPedidoAction,
-} from "@/lib/actions/admin-actions";
 import { getDataSource, isDemoMode } from "@/lib/data-source";
 import {
   etiquetaCategoria,
@@ -132,15 +128,8 @@ export function PedidosInboxClient({
 
     setOcupadoId(pedido.id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().updatePedidoEstado(pedido.id, parsed.data);
-      } else {
-        const res = await cambiarEstadoPedidoAction(pedido.id, parsed.data);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().updatePedidoEstado(pedido.id, parsed.data);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setFeedback(
@@ -162,16 +151,8 @@ export function PedidosInboxClient({
     setFeedback(null);
     setOcupadoId(pedido.id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().deletePedido(pedido.id);
-      } else {
-        const res = await eliminarPedidoAction(pedido.id);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setConfirmDeleteId(null);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().deletePedido(pedido.id);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setConfirmDeleteId(null);

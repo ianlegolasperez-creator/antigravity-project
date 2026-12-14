@@ -1,5 +1,11 @@
 import { demoDataSource } from "@/lib/demo/demo-data-source";
-import { supabaseDataSource } from "@/lib/supabase/supabase-data-source";
+import { fileDataSource } from "@/lib/file-data-source";
+import {
+  type DataSourceMode,
+  getDataSourceMode,
+  isDemoMode,
+  isFileMode,
+} from "@/lib/mode";
 import type {
   Alumno,
   CreateAlumnoInput,
@@ -22,6 +28,8 @@ import type {
   UpdatePuntuacionInput,
   UpdateSalonInput,
 } from "@/lib/types";
+
+export { type DataSourceMode, getDataSourceMode, isDemoMode, isFileMode };
 
 export interface DataSource {
   // Lecturas
@@ -77,15 +85,6 @@ export interface DataSource {
   updatePerfilProfesor(input: UpdatePerfilInput): Promise<PerfilProfesor>;
 }
 
-export function isDemoMode(): boolean {
-  if (process.env.NEXT_PUBLIC_DEMO === "1") {
-    return true;
-  }
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const anonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
-  return !url || !anonKey;
-}
-
 export function getDataSource(): DataSource {
-  return isDemoMode() ? demoDataSource : supabaseDataSource;
+  return getDataSourceMode() === "demo" ? demoDataSource : fileDataSource;
 }

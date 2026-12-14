@@ -5,7 +5,6 @@ import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { AlertIcon, CheckIcon, CloseIcon } from "@/components/icons";
 import { useDemoSnapshot } from "@/components/useDemoSnapshot";
-import { actualizarPerfilProfesorAction } from "@/lib/actions/admin-actions";
 import { getDataSource, isDemoMode } from "@/lib/data-source";
 import type { DemoState, PerfilProfesor } from "@/lib/types";
 import { perfilProfesorSchema } from "@/lib/validators";
@@ -211,19 +210,12 @@ export function PerfilEditorClient({
 
     setGuardando(true);
     try {
-      if (isDemoMode()) {
-        await getDataSource().updatePerfilProfesor(parsed.data);
-      } else {
-        const res = await actualizarPerfilProfesorAction(parsed.data);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setGuardando(false);
-          return;
-        }
+      await getDataSource().updatePerfilProfesor(parsed.data);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setDraft(null);
-      setFeedback("Perfil «Sobre mí» guardado y publicado correctamente.");
+      setFeedback("Perfil «Sobre mí» guardado correctamente.");
     } catch (err) {
       setErrorMsg(
         err instanceof Error

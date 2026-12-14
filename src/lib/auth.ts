@@ -1,13 +1,13 @@
 import crypto from "node:crypto";
 import { cookies } from "next/headers";
-import { isDemoMode } from "@/lib/data-source";
+import { isDemoMode } from "@/lib/mode";
 
 export const ADMIN_COOKIE_NAME = "aula_admin_session";
 
 /**
  * PIN de desarrollo utilizado únicamente cuando `ADMIN_PIN` no está definido
  * en las variables de entorno y la aplicación corre en modo demo (`isDemoMode()`).
- * En producción (Supabase sin modo demo), `ADMIN_PIN` es obligatorio.
+ * En modo archivo (`data/aula.json`), `ADMIN_PIN` es obligatorio.
  */
 const DEMO_DEV_ADMIN_PIN = "1234";
 

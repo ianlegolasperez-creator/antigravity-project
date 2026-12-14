@@ -3,8 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { CloseIcon } from "@/components/icons";
-import { crearPedidoPublicoAction } from "@/lib/actions/pedido-public-actions";
-import { getDataSource, isDemoMode } from "@/lib/data-source";
+import { getDataSource } from "@/lib/data-source";
 import { etiquetaCategoria, formatPrecio } from "@/lib/format";
 import type { Producto } from "@/lib/types";
 import { createPedidoSchema } from "@/lib/validators";
@@ -46,18 +45,8 @@ export function OrderRequestModal({
 
     setEnviando(true);
     try {
-      if (isDemoMode()) {
-        const pedido = await getDataSource().createPedido(parsed.data);
-        router.push(`/pedido/${pedido.id}`);
-      } else {
-        const res = await crearPedidoPublicoAction(parsed.data);
-        if (!res.ok) {
-          setError(res.error);
-          setEnviando(false);
-          return;
-        }
-        router.push(`/pedido/${res.data.id}`);
-      }
+      const pedido = await getDataSource().createPedido(parsed.data);
+      router.push(`/pedido/${pedido.id}`);
     } catch (err) {
       setError(
         err instanceof Error ? err.message : "No se pudo enviar la solicitud",

@@ -1,10 +1,7 @@
-export function DemoBadge() {
-  const isDemo =
-    process.env.NEXT_PUBLIC_DEMO === "1" ||
-    !process.env.NEXT_PUBLIC_SUPABASE_URL ||
-    !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+import { isDemoMode } from "@/lib/mode";
 
-  if (!isDemo) {
+export function DemoBadge() {
+  if (!isDemoMode()) {
     return null;
   }
 

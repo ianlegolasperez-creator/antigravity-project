@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
+import { PublishChangesButton } from "@/components/admin/PublishChangesButton";
 import { ShieldIcon } from "@/components/icons";
 import { logoutAdminAction } from "@/lib/actions/auth-actions";
 
@@ -39,14 +40,16 @@ export function AdminNav() {
 
   return (
     <div className="rounded-lg border border-border bg-surface p-3 sm:p-4">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border pb-3">
+      <div className="flex flex-wrap items-start justify-between gap-3 border-b border-border pb-3 sm:items-center">
         <div className="flex items-center gap-2 text-sm font-semibold text-fg">
           <span className="inline-flex h-7 w-7 items-center justify-center rounded-md bg-primary/10 text-primary">
             <ShieldIcon className="h-4 w-4" />
           </span>
           <span>Zona del profesor</span>
         </div>
+
         <div className="flex flex-wrap items-center gap-2">
+          <PublishChangesButton />
           <Link
             href="/"
             className="inline-flex min-h-10 items-center rounded-md border border-border px-3 py-1.5 text-xs font-medium text-fg-muted transition-colors hover:bg-surface-muted hover:text-fg"

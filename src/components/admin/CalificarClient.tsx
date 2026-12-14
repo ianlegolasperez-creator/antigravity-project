@@ -6,13 +6,6 @@ import { useMemo, useState } from "react";
 import { ScoreSelector } from "@/components/admin/ScoreSelector";
 import { AlertIcon, CheckIcon, StarIcon } from "@/components/icons";
 import { useDemoSnapshot } from "@/components/useDemoSnapshot";
-import {
-  anularPuntuacionAction,
-  borrarPuntuacionAction,
-  crearPuntuacionAction,
-  editarPuntuacionAction,
-  reactivarPuntuacionAction,
-} from "@/lib/actions/admin-actions";
 import { getDataSource, isDemoMode } from "@/lib/data-source";
 import { formatFechaHora, normalizarTexto } from "@/lib/format";
 import type { DemoState, PuntosValor, Puntuacion } from "@/lib/types";
@@ -194,15 +187,8 @@ export function CalificarClient({ initialData }: { initialData: DemoState }) {
         autor: parsed.data.autor,
       };
 
-      if (isDemoMode()) {
-        await getDataSource().createPuntuacion(payload);
-      } else {
-        const res = await crearPuntuacionAction(payload);
-        if (!res.ok) {
-          setFormError(res.error);
-          setGuardando(false);
-          return;
-        }
+      await getDataSource().createPuntuacion(payload);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
 
@@ -261,15 +247,8 @@ export function CalificarClient({ initialData }: { initialData: DemoState }) {
         comentario: parsed.data.comentario,
       };
 
-      if (isDemoMode()) {
-        await getDataSource().updatePuntuacion(id, payload);
-      } else {
-        const res = await editarPuntuacionAction(id, payload);
-        if (!res.ok) {
-          setRowError(res.error);
-          setProcesandoId(null);
-          return;
-        }
+      await getDataSource().updatePuntuacion(id, payload);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
 
@@ -303,21 +282,11 @@ export function CalificarClient({ initialData }: { initialData: DemoState }) {
 
     setProcesandoId(id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().anularPuntuacion(
-          id,
-          parsed.data.motivo_anulacion,
-        );
-      } else {
-        const res = await anularPuntuacionAction(
-          id,
-          parsed.data.motivo_anulacion,
-        );
-        if (!res.ok) {
-          setRowError(res.error);
-          setProcesandoId(null);
-          return;
-        }
+      await getDataSource().anularPuntuacion(
+        id,
+        parsed.data.motivo_anulacion,
+      );
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
 
@@ -340,15 +309,8 @@ export function CalificarClient({ initialData }: { initialData: DemoState }) {
     setFeedback(null);
     setProcesandoId(id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().reactivarPuntuacion(id);
-      } else {
-        const res = await reactivarPuntuacionAction(id);
-        if (!res.ok) {
-          setRowError(res.error);
-          setProcesandoId(null);
-          return;
-        }
+      await getDataSource().reactivarPuntuacion(id);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setFeedback("Puntuación reactivada correctamente.");
@@ -368,15 +330,8 @@ export function CalificarClient({ initialData }: { initialData: DemoState }) {
     setFeedback(null);
     setProcesandoId(id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().deletePuntuacion(id);
-      } else {
-        const res = await borrarPuntuacionAction(id);
-        if (!res.ok) {
-          setRowError(res.error);
-          setProcesandoId(null);
-          return;
-        }
+      await getDataSource().deletePuntuacion(id);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setConfirmandoBorrarId(null);

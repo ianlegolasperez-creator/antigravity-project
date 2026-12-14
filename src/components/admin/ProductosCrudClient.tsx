@@ -4,11 +4,6 @@ import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { AlertIcon, CheckIcon } from "@/components/icons";
 import { useDemoSnapshot } from "@/components/useDemoSnapshot";
-import {
-  actualizarProductoAction,
-  crearProductoAction,
-  eliminarProductoAction,
-} from "@/lib/actions/admin-actions";
 import { getDataSource, isDemoMode } from "@/lib/data-source";
 import { etiquetaCategoria, formatPrecio } from "@/lib/format";
 import type { DemoState, Producto } from "@/lib/types";
@@ -107,29 +102,15 @@ export function ProductosCrudClient({
     setGuardando(true);
     try {
       if (editandoId) {
-        if (isDemoMode()) {
-          await getDataSource().updateProducto(editandoId, parsed.data);
-        } else {
-          const res = await actualizarProductoAction(editandoId, parsed.data);
-          if (!res.ok) {
-            setErrorMsg(res.error);
-            setGuardando(false);
-            return;
-          }
+        await getDataSource().updateProducto(editandoId, parsed.data);
+        if (!isDemoMode() && navigator.onLine) {
           router.refresh();
         }
         resetFormulario(state.productos.length + 1);
         setFeedback(`Producto «${parsed.data.nombre}» actualizado.`);
       } else {
-        if (isDemoMode()) {
-          await getDataSource().createProducto(parsed.data);
-        } else {
-          const res = await crearProductoAction(parsed.data);
-          if (!res.ok) {
-            setErrorMsg(res.error);
-            setGuardando(false);
-            return;
-          }
+        await getDataSource().createProducto(parsed.data);
+        if (!isDemoMode() && navigator.onLine) {
           router.refresh();
         }
         resetFormulario(state.productos.length + 2);
@@ -159,15 +140,8 @@ export function ProductosCrudClient({
 
     setOcupadoId(producto.id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().updateProducto(producto.id, payload);
-      } else {
-        const res = await actualizarProductoAction(producto.id, payload);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().updateProducto(producto.id, payload);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setFeedback(
@@ -189,16 +163,8 @@ export function ProductosCrudClient({
     setFeedback(null);
     setOcupadoId(producto.id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().deleteProducto(producto.id);
-      } else {
-        const res = await eliminarProductoAction(producto.id);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setConfirmDeleteId(null);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().deleteProducto(producto.id);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       if (editandoId === producto.id) {

@@ -5,15 +5,6 @@ import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { AlertIcon, CheckIcon } from "@/components/icons";
 import { useDemoSnapshot } from "@/components/useDemoSnapshot";
-import {
-  actualizarAlumnoAction,
-  actualizarGrupoAction,
-  actualizarSalonAction,
-  crearAlumnoAction,
-  crearGrupoAction,
-  eliminarAlumnoAction,
-  eliminarGrupoAction,
-} from "@/lib/actions/admin-actions";
 import { getDataSource, isDemoMode } from "@/lib/data-source";
 import { normalizarTexto } from "@/lib/format";
 import type { Alumno, DemoState, Grupo, Salon } from "@/lib/types";
@@ -112,15 +103,8 @@ export function AlumnosCrudClient({ initialData }: { initialData: DemoState }) {
 
     setOcupadoId(salon.id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().updateSalon(salon.id, payload);
-      } else {
-        const res = await actualizarSalonAction(salon.id, payload);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().updateSalon(salon.id, payload);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setFeedback(
@@ -151,15 +135,8 @@ export function AlumnosCrudClient({ initialData }: { initialData: DemoState }) {
 
     setOcupadoId(salon.id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().updateSalon(salon.id, parsed.data);
-      } else {
-        const res = await actualizarSalonAction(salon.id, parsed.data);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().updateSalon(salon.id, parsed.data);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setEditSalonId(null);
@@ -198,15 +175,8 @@ export function AlumnosCrudClient({ initialData }: { initialData: DemoState }) {
 
     setOcupadoId("crear-grupo");
     try {
-      if (isDemoMode()) {
-        await getDataSource().createGrupo(parsed.data);
-      } else {
-        const res = await crearGrupoAction(parsed.data);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().createGrupo(parsed.data);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setNuevoGrupoNombre("");
@@ -236,15 +206,8 @@ export function AlumnosCrudClient({ initialData }: { initialData: DemoState }) {
 
     setOcupadoId(id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().updateGrupo(id, parsed.data);
-      } else {
-        const res = await actualizarGrupoAction(id, parsed.data);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().updateGrupo(id, parsed.data);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setEditGrupoId(null);
@@ -262,16 +225,8 @@ export function AlumnosCrudClient({ initialData }: { initialData: DemoState }) {
     limpiarAvisos();
     setOcupadoId(grupo.id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().deleteGrupo(grupo.id);
-      } else {
-        const res = await eliminarGrupoAction(grupo.id);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setConfirmDeleteGrupoId(null);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().deleteGrupo(grupo.id);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setConfirmDeleteGrupoId(null);
@@ -312,15 +267,8 @@ export function AlumnosCrudClient({ initialData }: { initialData: DemoState }) {
 
     setOcupadoId("crear-alumno");
     try {
-      if (isDemoMode()) {
-        await getDataSource().createAlumno(parsed.data);
-      } else {
-        const res = await crearAlumnoAction(parsed.data);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().createAlumno(parsed.data);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setNuevoAlumnoNombre("");
@@ -353,15 +301,8 @@ export function AlumnosCrudClient({ initialData }: { initialData: DemoState }) {
 
     setOcupadoId(id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().updateAlumno(id, parsed.data);
-      } else {
-        const res = await actualizarAlumnoAction(id, parsed.data);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().updateAlumno(id, parsed.data);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setEditAlumnoId(null);
@@ -386,15 +327,8 @@ export function AlumnosCrudClient({ initialData }: { initialData: DemoState }) {
 
     setOcupadoId(alumno.id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().updateAlumno(alumno.id, payload);
-      } else {
-        const res = await actualizarAlumnoAction(alumno.id, payload);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().updateAlumno(alumno.id, payload);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setFeedback(
@@ -415,16 +349,8 @@ export function AlumnosCrudClient({ initialData }: { initialData: DemoState }) {
     limpiarAvisos();
     setOcupadoId(alumno.id);
     try {
-      if (isDemoMode()) {
-        await getDataSource().deleteAlumno(alumno.id);
-      } else {
-        const res = await eliminarAlumnoAction(alumno.id);
-        if (!res.ok) {
-          setErrorMsg(res.error);
-          setConfirmDeleteAlumnoId(null);
-          setOcupadoId(null);
-          return;
-        }
+      await getDataSource().deleteAlumno(alumno.id);
+      if (!isDemoMode() && navigator.onLine) {
         router.refresh();
       }
       setConfirmDeleteAlumnoId(null);
